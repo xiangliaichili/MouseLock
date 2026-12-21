@@ -1,0 +1,25 @@
+.venv/
+data/
+__pycache__/
+*.py[cod]
+tests/_*/
+tests/*.png
+tests/*.txt
+
+# ==== 上传自动追加（publish_repos.py） ====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.workbuddy/
+.wbapp_*
+*.pre-upload.bak
+
+dist/
+build/
+*.spec
